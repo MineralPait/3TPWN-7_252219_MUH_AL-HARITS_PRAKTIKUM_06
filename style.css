@@ -273,3 +273,27 @@ button:hover {
 .pesan-sukses:empty {
   display: none;
 }
+
+.konten h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+.konten .pesan-error,
+.konten .pesan-sukses {
+    margin: 14px 0 18px;
+}
+
+.tabel-data td:last-child,
+.tabel-data th:last-child {
+    white-space: nowrap;
+}
+
+.sidebar form + h2,
+.sidebar ul + h2 {
+    margin-top: 26px;
+}
+
+.sidebar .form-buku button {
+    width: 100%;
+}
